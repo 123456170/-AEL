@@ -1,0 +1,9 @@
+# AutonomousExperiment Lab — CPU-only, Python 3.11+
+# Install:  pip install -r requirements.txt
+# Run:      streamlit run app.py
+# The app opens with a live, auto-started simulation (seed 42) — no blank dashboard.
+
+streamlit
+numpy
+pandas
+plotly
